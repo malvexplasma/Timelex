@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Privacy Policy — Timelex</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg: #08090c;
+      --surface: #111318;
+      --surface-elevated: #171a21;
+      --border: #232733;
+      --text: #f3f5f8;
+      --muted: #9ca3b4;
+      --accent: #34d399;
+      --accent-soft: rgba(52, 211, 153, 0.12);
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background:
+        radial-gradient(circle at 50% 0%, rgba(52, 211, 153, 0.08), transparent 45%),
+        var(--bg);
+      color: var(--text);
+      line-height: 1.7;
+      padding: 48px 16px 64px;
+      -webkit-font-smoothing: antialiased;
+    }
+    main {
+      max-width: 780px;
+      margin: 0 auto;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 24px;
+      padding: 40px 36px;
+      box-shadow: 0 24px 60px rgba(0, 0, 0, 0.45);
+    }
+    .brand-bar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 12px;
+      padding-bottom: 24px;
+      margin-bottom: 28px;
+      border-bottom: 1px solid var(--border);
+    }
+    .brand-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 6px 12px;
+      border-radius: 999px;
+      background: var(--accent-soft);
+      color: var(--accent);
+      font-family: "Plus Jakarta Sans", sans-serif;
+      font-size: 0.78rem;
+      font-weight: 700;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+    }
+    .meta {
+      font-size: 0.875rem;
+      color: var(--muted);
+    }
+    h1 {
+      font-family: "Plus Jakarta Sans", sans-serif;
+      margin: 0 0 12px;
+      font-size: 2.1rem;
+      font-weight: 800;
+      letter-spacing: -0.025em;
+      line-height: 1.2;
+    }
+    .lead {
+      font-size: 1.03rem;
+      color: var(--muted);
+      margin: 0 0 28px;
+    }
+    section {
+      background: var(--surface-elevated);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 20px 22px;
+      margin-bottom: 16px;
+    }
+    h2 {
+      font-family: "Plus Jakarta Sans", sans-serif;
+      margin: 0 0 10px;
+      font-size: 1.08rem;
+      font-weight: 700;
+      color: var(--text);
+      letter-spacing: -0.01em;
+    }
+    h2 span {
+      color: var(--accent);
+      margin-right: 6px;
+    }
+    p { margin: 0 0 10px; color: var(--muted); font-size: 0.95rem; }
+    p:last-child { margin-bottom: 0; }
+    ul { margin: 8px 0 0; padding-left: 20px; }
+    li { color: var(--muted); font-size: 0.95rem; margin-bottom: 8px; }
+    li:last-child { margin-bottom: 0; }
+    strong { color: var(--text); font-weight: 600; }
+    code {
+      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+      font-size: 0.85em;
+      background: rgba(255, 255, 255, 0.06);
+      padding: 2px 6px;
+      border-radius: 6px;
+      color: var(--text);
+    }
+    a {
+      color: var(--accent);
+      text-decoration: none;
+      font-weight: 500;
+    }
+    a:hover { text-decoration: underline; }
+    footer {
+      margin-top: 24px;
+      padding-top: 20px;
+      border-top: 1px solid var(--border);
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 12px;
+      font-size: 0.875rem;
+      color: var(--muted);
+    }
+    @media (max-width: 600px) {
+      main { padding: 26px 20px; border-radius: 18px; }
+      h1 { font-size: 1.65rem; }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <div class="brand-bar">
+      <span class="brand-pill">Timelex &bull; MalvexPlasma</span>
+      <span class="meta">Effective Date: December 5, 2026</span>
+    </div>
+
+    <h1>Privacy Policy</h1>
+    <p class="lead">
+      Timelex is a weekly planner and focus timer built by <strong>MalvexPlasma</strong>.
+      We respect your privacy and collect only the minimum information needed to manage your account,
+      14-day free trial, and Google Play license.
+    </p>
+
+    <section>
+      <h2><span>01.</span> Information We Collect</h2>
+      <ul>
+        <li>
+          <strong>Google Sign-In Account:</strong> When you sign in with Google, we receive your
+          Google User ID (<code>uid</code>), email address, display name, and profile photo URL via
+          Firebase Authentication to authenticate your account and sync your license across your devices.
+        </li>
+        <li>
+          <strong>Trial, Device &amp; Purchase Status:</strong> We store your trial start timestamp,
+          optional 7-day extension timestamp, and up to 3 registered device identifiers in Google Cloud Firestore.
+          Purchases are processed by <strong>Google Play Billing</strong> and verified through <strong>RevenueCat</strong>.
+          We never see or store your credit card or payment details.
+        </li>
+        <li>
+          <strong>Local Schedule Data:</strong> Your weekly planner blocks, tags, focus timer sessions,
+          and app settings are stored <strong>locally on your device</strong> and are never uploaded to our servers.
+        </li>
+      </ul>
+    </section>
+
+    <section>
+      <h2><span>02.</span> How We Use Information</h2>
+      <ul>
+        <li>To authenticate your account and provide access to Timelex.</li>
+        <li>To manage your 14-day free trial and verify active Google Play subscriptions or lifetime licenses.</li>
+        <li>To prevent trial abuse and unauthorized multi-user account sharing.</li>
+      </ul>
+      <p style="margin-top: 10px;">
+        We do <strong>not</strong> sell, rent, or trade your personal information, and Timelex contains <strong>no</strong> third-party ads.
+      </p>
+    </section>
+
+    <section>
+      <h2><span>03.</span> Third-Party Services</h2>
+      <ul>
+        <li><strong>Google Firebase (Authentication, Cloud Firestore &amp; Crashlytics):</strong> Account sign-in, trial/device status, and optional crash diagnostics.</li>
+        <li><strong>Google Play Billing &amp; RevenueCat:</strong> In-app purchase processing and receipt verification.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2><span>04.</span> Data Retention &amp; Account Deletion</h2>
+      <p>
+        You can permanently delete your Timelex account at any time inside the app via
+        <strong>Account &rarr; Delete Account</strong>, or through our
+        <a href="delete-account.html">Account Deletion page</a>.
+      </p>
+      <p>
+        Deleting your account permanently removes your Firebase Authentication account and personal profile
+        (email, display name, and user ID). To prevent repeated free-trial abuse, an anonymized one-way
+        SHA-256 hash containing only trial timestamps (with zero personal details) is retained solely for fraud prevention.
+      </p>
+    </section>
+
+    <section>
+      <h2><span>05.</span> Children's Privacy</h2>
+      <p>
+        Timelex is not directed to children under 13 (or the minimum age required by local law) without parental consent.
+      </p>
+    </section>
+
+    <section>
+      <h2><span>06.</span> Contact Us</h2>
+      <p>
+        Questions about this Privacy Policy or your data? Email us at
+        <a href="mailto:malvexplasma@gmail.com">malvexplasma@gmail.com</a>.
+      </p>
+    </section>
+
+    <footer>
+      <span>&copy; 2026 MalvexPlasma. All rights reserved.</span>
+      <a href="delete-account.html">Delete Account Instructions &rarr;</a>
+    </footer>
+  </main>
+</body>
+</html>
